@@ -1,5 +1,3 @@
-### 2/ Configure multiple kernels
-
 #### Configuration du kernel de Python 2 pour Jupyterhub (sous `jupyterweb`)
 
      su jupyterweb
