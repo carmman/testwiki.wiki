@@ -46,6 +46,17 @@ On installe dans le repertoire créé précédemment et en tant que `jupyterweb`
 <br>
  Attention à la version en cours d'Anaconda. Si vous suivez ces pas d'installation, vérifiez dans le [site](https://www.continuum.io/downloads) le lien à utiliser pour le téléchargement de l'installateur.  Récupérez le lien pour Python 3.x et non la 2.7.  Jupyterhub a besoin de la version 3.x pour fonctionner.<br>
 <br>
-`# DERNIERE VERSION anaconda3 POUR Linux, le 12/01/2016`<br>
-`wget https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda3-2.4.1-Linux-x86_64.sh`
+_`# RECUPERE LA DERNIERE VERSION anaconda3 POUR Linux. Ici le lien active le 12/01/2016`<br>_
+`wget https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda3-2.4.1-Linux-x86_64.sh`<br><br>
+_`# INSTALLE ...`<br>_
+_`# --> Infos à donner lors de la procedure d'installation:`<br>_
+_`# `_ &nbsp;&nbsp;&nbsp; _`REPERTOIRE D'INSTALL ... /opt/jupyter/anaconda3`<br>_
+_`# `_ &nbsp;&nbsp;&nbsp; _`ADD TO PATH ............ NO ... (ne pas ajouter dans BASHRC de jupyterweb)`<br>_
 `bash Anaconda3-2.4.1-Linux-x86_64.sh`<br>
+
+### Création des environnements virtuels Python 2 et 3 (sous `jupyterweb`)
+Anaconda permet la création d'environnements virtuels avec, par exemple, différentes versions de Python, peu importe la version installée.  Ces environnements vont nous permettre, notamment, d'ajouter l'environnement Python 2 comme un nouvel kernel à Jupyterhub. On verra cela plus bas.<br>
+
+su jupyterweb
+/opt/jupyter/anaconda3/bin/conda create -n python2_venv python=2
+/opt/jupyter/anaconda3/bin/conda create -n python3_venv python=3
