@@ -60,7 +60,3 @@ su jupyterweb
 /opt/jupyter/anaconda3/bin/conda create -n python2_venv python=2
 /opt/jupyter/anaconda3/bin/conda create -n python3_venv python=3
 
-
-> toto tata
-
-    toto tata
