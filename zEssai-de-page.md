@@ -24,11 +24,22 @@ Un blockquotes ligne 2 (qui sera collée à la précédente).
 
     c'est un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock un codeblock.
 
-    >`codeblock avec blockquotes 1`
-    `codeblock avec blockquotes 2`
-    `begin`
-        `codeblock avec blockquotes 2.1`
-    `end`
+    >codeblock avec blockquotes et saut de ligne 1<br>
+    codeblock avec blockquotes 2<br>
+    begin<br>
+
+    >    codeblock avec blockquotes 2.1<br>
+
+    >end<br>
+
+
+    >`codeblock avec blockquotes, code et saut de ligne 1`<br>
+    `codeblock avec blockquotes 2`<br>
+    `begin`<br>
+
+    >    `codeblock avec blockquotes 2.1`<br>
+
+    >`end`<br>
 
 ***
 teste sous une ligne
