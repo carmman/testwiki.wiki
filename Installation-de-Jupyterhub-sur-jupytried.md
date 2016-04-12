@@ -1,4 +1,3 @@
-## Installation de Jupyterhub sur `jupytried` - la VM pour le L-IPSL
 
 Les pas qui sont proposés ici sont inspirés de la procedure présentée par Nicolas Carenton lors de la _Install-party_ de Jupyterhub à l'IPSL en novembre 2015. Voir la procedure de Nicolas [ici](https://github.com/ncaripsl/jupyter/wiki/Jupyterhub-Installation).
 
@@ -60,3 +59,8 @@ Anaconda permet la création d'environnements virtuels avec, par exemple, diffé
 su jupyterweb
 /opt/jupyter/anaconda3/bin/conda create -n python2_venv python=2
 /opt/jupyter/anaconda3/bin/conda create -n python3_venv python=3
+
+
+> toto tata
+
+    toto tata
