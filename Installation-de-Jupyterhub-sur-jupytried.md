@@ -23,12 +23,13 @@ Ajout du _repository_ `epel-release` et quelques paquetages.<br>
 `mkdir /opt/jupyter`
 
 ### Création de usager et du groupe qui gérera le service (sous `root`)
-Création d'un usager sans mot de passe pour gérer le service Jupyterhub, ainsi ce n'est pas `root` qui le lance et on évite une faille de sécurité.<br>
+Par sécurité, il est préférable d'éviter que ce soit `root` qui lance directement le service.  La création d'un usager, sans mot de passe et avec peu de droits, pour gérer le service Jupyterhub limite l'action dans le serveur lors d'une éventuelle intrusion.<br>
+<br>
 `groupadd jupyterweb`<br>
 `useradd jupyterweb -g jupyterweb`<br>
 `chown jupyterweb.jupyterweb /opt/jupyter`<br>
 
-##NC## Test user creation (as root)
-groupadd ipsl
-useradd testusr -g ipsl
-passwd testusr
+### Création de usager de test (sous `root`)
+`groupadd ipsl`<br>
+`useradd testusr -g ipsl`<br>
+`passwd testusr`<br>
