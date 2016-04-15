@@ -1,1 +1,1 @@
-Welcome to the jupytried wiki!
+Welcome to the jupy wiki!
